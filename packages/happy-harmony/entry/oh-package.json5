@@ -1,0 +1,10 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "Native Happy client entry module",
+  "main": "",
+  "dependencies": {
+    "@happy/wire": "file:../packages/wire",
+    "@happy/nacl": "file:../packages/nacl"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "@happy/nacl",
+  "version": "0.1.0",
+  "description": "Native NaCl primitives for Happy on HarmonyOS.",
+  "main": "Index.ets",
+  "license": "MIT",
+  "dependencies": {
+    "libhappy_nacl.so": "file:./src/main/cpp/types/libhappy_nacl"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "modelVersion": "5.0.2",
+  "description": "Happy native HarmonyOS client",
+  "version": "0.1.0",
+  "dependencies": {},
+  "devDependencies": {}
+}

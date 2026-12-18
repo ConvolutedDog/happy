@@ -1,0 +1,8 @@
+{
+  "name": "@happy/wire",
+  "version": "0.1.0",
+  "description": "Happy wire contracts and validated ArkTS JSON parsers; no transport or cryptography.",
+  "main": "Index.ets",
+  "license": "MIT",
+  "dependencies": {}
+}

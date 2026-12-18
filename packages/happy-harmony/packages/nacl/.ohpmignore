@@ -1,0 +1,6 @@
+# Keep the HAR limited to active native sources, types, and platform libraries.
+/packages
+/src/bridge.cpp
+/src/bridge_c.c
+/src/portable.h
+/test

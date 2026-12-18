@@ -1,0 +1,7 @@
+{
+  "module": {
+    "name": "happy_nacl",
+    "type": "har",
+    "deviceTypes": ["phone", "tablet"]
+  }
+}

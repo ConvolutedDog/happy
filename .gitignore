@@ -69,3 +69,6 @@ happy-workspaces/
 
 .context/
 .happy-tmp/
+
+# HarmonyOS / Hvigor caches created at the repo root
+.hvigor/

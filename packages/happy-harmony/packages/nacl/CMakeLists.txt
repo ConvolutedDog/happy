@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.15)
+project(happy_nacl LANGUAGES C)
+add_library(happy_nacl SHARED src/bridge.c vendor/tweetnacl/tweetnacl.c)
+target_compile_features(happy_nacl PRIVATE c_std_11)
+set_target_properties(happy_nacl PROPERTIES C_VISIBILITY_PRESET hidden)
+target_compile_definitions(happy_nacl PRIVATE NAPI_VERSION=8)
+target_compile_options(happy_nacl PRIVATE -Wall -Wextra)
+target_link_libraries(happy_nacl PRIVATE ace_napi.z)

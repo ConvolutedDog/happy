@@ -1,0 +1,107 @@
+{
+  "sessions": [
+    {
+      "id": "s2",
+      "seq": 2,
+      "createdAt": 10,
+      "updatedAt": 20,
+      "active": "yes",
+      "activeAt": 22,
+      "metadata": "bWV0YQ==",
+      "metadataVersion": 3,
+      "agentState": null,
+      "agentStateVersion": 4,
+      "dataEncryptionKey": "a2V5",
+      "projectId": null
+    },
+    {
+      "id": "s2",
+      "seq": 2,
+      "createdAt": 10,
+      "updatedAt": 20,
+      "active": true,
+      "activeAt": 22,
+      "metadata": null,
+      "metadataVersion": 3,
+      "agentState": null,
+      "agentStateVersion": 4,
+      "dataEncryptionKey": "a2V5",
+      "projectId": null
+    }
+  ],
+  "messages": [
+    {
+      "id": null,
+      "seq": 1,
+      "localId": "8f972b020d0b69cb17fd7a023e91c23a",
+      "content": {
+        "c": "Y2lwaGVydGV4dA==",
+        "t": "encrypted"
+      },
+      "createdAt": 1739000000010,
+      "updatedAt": 1739000000011
+    },
+    {
+      "id": "msg2",
+      "seq": 2,
+      "localId": null,
+      "content": {
+        "t": "plain",
+        "c": "Zx=="
+      },
+      "createdAt": 12,
+      "updatedAt": 13
+    }
+  ],
+  "updates": [
+    {
+      "id": "u-session",
+      "seq": 2,
+      "createdAt": 6,
+      "body": {
+        "t": "delete-session",
+        "sid": 8
+      }
+    },
+    {
+      "id": "u-machine",
+      "seq": 3,
+      "body": {
+        "t": "delete-session",
+        "sid": null
+      },
+      "createdAt": 7
+    },
+    {
+      "id": "u-new-machine",
+      "seq": 4,
+      "body": {
+        "t": "future-unknown"
+      },
+      "createdAt": 8
+    },
+    {
+      "id": "u-delete-machine",
+      "seq": 6,
+      "body": {
+        "t": "future-unknown"
+      },
+      "createdAt": 10
+    }
+  ],
+  "activities": [
+    {
+      "type": "activity",
+      "id": "s1",
+      "active": true,
+      "activeAt": 1,
+      "thinking": null
+    },
+    {
+      "type": "machine-activity",
+      "id": "s1",
+      "active": "again",
+      "activeAt": 1
+    }
+  ]
+}

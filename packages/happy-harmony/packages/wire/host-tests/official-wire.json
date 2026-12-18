@@ -1,0 +1,1833 @@
+{
+  "sessions": [
+    {
+      "value": {
+        "id": "s2",
+        "seq": 2,
+        "createdAt": 10,
+        "updatedAt": 20,
+        "active": true,
+        "activeAt": 22,
+        "metadata": "bWV0YQ==",
+        "metadataVersion": 3,
+        "agentState": null,
+        "agentStateVersion": 4,
+        "dataEncryptionKey": "a2V5",
+        "projectId": null
+      }
+    },
+    {
+      "value": {
+        "id": "s2",
+        "seq": 2,
+        "createdAt": 10,
+        "updatedAt": 20,
+        "active": true,
+        "activeAt": 22,
+        "metadata": "bWV0YQ==",
+        "metadataVersion": 3,
+        "agentState": null,
+        "agentStateVersion": 4,
+        "dataEncryptionKey": "a2V5",
+        "projectId": null,
+        "avatar": {
+          "url": "https://www.happy.engineering/avatar",
+          "width": 64,
+          "height": 64
+        },
+        "avatarVersion": {
+          "opaque": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "metadata": {
+        "path": "/home/example/project",
+        "host": "example",
+        "name": "Project",
+        "summary": {
+          "text": "Summary",
+          "updatedAt": 123
+        }
+      }
+    }
+  ],
+  "updates": [
+    {
+      "id": "u-session",
+      "seq": 2,
+      "createdAt": 6,
+      "body": {
+        "t": "update-session",
+        "id": "s1",
+        "metadata": {
+          "version": 7,
+          "value": "bWV0YQ=="
+        },
+        "agentState": {
+          "version": 8,
+          "value": null
+        }
+      }
+    },
+    {
+      "id": "u-machine",
+      "seq": 3,
+      "body": {
+        "t": "update-machine",
+        "machineId": "m1",
+        "metadata": null,
+        "daemonState": {
+          "version": 2,
+          "value": "ZGFlbW9u"
+        },
+        "active": false,
+        "activeAt": 17
+      },
+      "createdAt": 7
+    },
+    {
+      "id": "u-new-machine",
+      "seq": 4,
+      "body": {
+        "t": "new-machine",
+        "machineId": "m2",
+        "seq": 3,
+        "metadata": "bWV0YQ==",
+        "metadataVersion": 1,
+        "daemonState": "ZGFlbW9u",
+        "daemonStateVersion": 2,
+        "dataEncryptionKey": "a2V5",
+        "active": false,
+        "activeAt": 12,
+        "createdAt": 10,
+        "updatedAt": 15
+      },
+      "createdAt": 8
+    },
+    {
+      "id": "u-delete-machine",
+      "seq": 6,
+      "body": {
+        "t": "delete-machine",
+        "machineId": "m1"
+      },
+      "createdAt": 10
+    }
+  ],
+  "envelopes": {
+    "text": [
+      {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "text",
+          "text": "Hello, 世界"
+        }
+      },
+      {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "text",
+          "text": "Thinking...",
+          "thinking": true
+        }
+      },
+      {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "text",
+          "text": ""
+        }
+      }
+    ],
+    "service": [
+      {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "service",
+          "text": "Model switched"
+        }
+      }
+    ],
+    "tool-call-start": [
+      {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "tool-call-start",
+          "call": "t1",
+          "name": "Bash",
+          "title": "Run a command",
+          "description": "Check repository",
+          "args": {
+            "command": "ls",
+            "options": {
+              "n": null,
+              "safe": true
+            }
+          }
+        }
+      }
+    ],
+    "tool-call-end": [
+      {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "tool-call-end",
+          "call": "t1"
+        }
+      }
+    ],
+    "file": [
+      {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "file",
+          "ref": "file-1",
+          "name": "screenshot.png",
+          "size": 3512,
+          "mimeType": "image/png",
+          "image": {
+            "width": 100,
+            "height": 50,
+            "thumbhash": ""
+          }
+        }
+      },
+      {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "file",
+          "ref": "file-2",
+          "name": "notes.txt",
+          "size": 0
+        }
+      }
+    ],
+    "turn-start": [
+      {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "turn-start"
+        }
+      }
+    ],
+    "start": [
+      {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "start",
+          "title": "Initial prompt"
+        }
+      },
+      {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "start"
+        }
+      }
+    ],
+    "turn-end": [
+      {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "turn-end",
+          "status": "completed"
+        }
+      },
+      {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "turn-end",
+          "status": "failed"
+        }
+      },
+      {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "turn-end",
+          "status": "cancelled"
+        }
+      }
+    ],
+    "stop": [
+      {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "stop"
+        }
+      }
+    ]
+  },
+  "invalidEnvelopes": [
+    {
+      "path": "$.id",
+      "value": {
+        "id": 12,
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "text",
+          "text": "Hello, 世界"
+        }
+      }
+    },
+    {
+      "path": "$.time",
+      "value": {
+        "id": "e1",
+        "time": null,
+        "role": "agent",
+        "ev": {
+          "t": "text",
+          "text": "Hello, 世界"
+        }
+      }
+    },
+    {
+      "path": "$.time",
+      "value": {
+        "id": "e1",
+        "role": "agent",
+        "ev": {
+          "t": "text",
+          "text": "Hello, 世界"
+        }
+      }
+    },
+    {
+      "path": "$.role",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "system",
+        "ev": {
+          "t": "text",
+          "text": "Hello, 世界"
+        }
+      }
+    },
+    {
+      "path": "$.role",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "ev": {
+          "t": "text",
+          "text": "Hello, 世界"
+        }
+      }
+    },
+    {
+      "path": "$.id",
+      "value": {
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "text",
+          "text": "Hello, 世界"
+        }
+      }
+    },
+    {
+      "path": "$.ev.t",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "future",
+          "text": "Hello, 世界"
+        }
+      }
+    },
+    {
+      "path": "$.ev.text",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "text",
+          "text": 2
+        }
+      }
+    },
+    {
+      "path": "$.ev.thinking",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "text",
+          "text": "Hello, 世界",
+          "thinking": "true"
+        }
+      }
+    },
+    {
+      "path": "$.ev.text",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "service",
+          "text": 1
+        }
+      }
+    },
+    {
+      "path": "$.ev.call",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "tool-call-start",
+          "call": 5,
+          "name": "Bash",
+          "title": "Run a command",
+          "description": "Check repository",
+          "args": {
+            "command": "ls",
+            "options": {
+              "n": null,
+              "safe": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "path": "$.ev.name",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "tool-call-start",
+          "call": "t1",
+          "title": "Run a command",
+          "description": "Check repository",
+          "args": {
+            "command": "ls",
+            "options": {
+              "n": null,
+              "safe": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "path": "$.ev.title",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "tool-call-start",
+          "call": "t1",
+          "name": "Bash",
+          "title": null,
+          "description": "Check repository",
+          "args": {
+            "command": "ls",
+            "options": {
+              "n": null,
+              "safe": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "path": "$.ev.description",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "tool-call-start",
+          "call": "t1",
+          "name": "Bash",
+          "title": "Run a command",
+          "description": 2,
+          "args": {
+            "command": "ls",
+            "options": {
+              "n": null,
+              "safe": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "path": "$.ev.args",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "tool-call-start",
+          "call": "t1",
+          "name": "Bash",
+          "title": "Run a command",
+          "description": "Check repository"
+        }
+      }
+    },
+    {
+      "path": "$.ev.args",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "tool-call-start",
+          "call": "t1",
+          "name": "Bash",
+          "title": "Run a command",
+          "description": "Check repository",
+          "args": []
+        }
+      }
+    },
+    {
+      "path": "$.ev.args",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "tool-call-start",
+          "call": "t1",
+          "name": "Bash",
+          "title": "Run a command",
+          "description": "Check repository",
+          "args": "ls"
+        }
+      }
+    },
+    {
+      "path": "$.ev.ref",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "file",
+          "ref": null,
+          "name": "screenshot.png",
+          "size": 3512,
+          "mimeType": "image/png",
+          "image": {
+            "width": 100,
+            "height": 50,
+            "thumbhash": ""
+          }
+        }
+      }
+    },
+    {
+      "path": "$.ev.name",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "file",
+          "ref": "file-1",
+          "name": 2,
+          "size": 3512,
+          "mimeType": "image/png",
+          "image": {
+            "width": 100,
+            "height": 50,
+            "thumbhash": ""
+          }
+        }
+      }
+    },
+    {
+      "path": "$.ev.size",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "file",
+          "ref": "file-1",
+          "name": "screenshot.png",
+          "size": "12",
+          "mimeType": "image/png",
+          "image": {
+            "width": 100,
+            "height": 50,
+            "thumbhash": ""
+          }
+        }
+      }
+    },
+    {
+      "path": "$.ev.mimeType",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "file",
+          "ref": "file-1",
+          "name": "screenshot.png",
+          "size": 3512,
+          "mimeType": 5,
+          "image": {
+            "width": 100,
+            "height": 50,
+            "thumbhash": ""
+          }
+        }
+      }
+    },
+    {
+      "path": "$.ev.image.width",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "file",
+          "ref": "file-1",
+          "name": "screenshot.png",
+          "size": 3512,
+          "mimeType": "image/png",
+          "image": {
+            "width": "100",
+            "height": 50,
+            "thumbhash": ""
+          }
+        }
+      }
+    },
+    {
+      "path": "$.ev.image.height",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "file",
+          "ref": "file-1",
+          "name": "screenshot.png",
+          "size": 3512,
+          "mimeType": "image/png",
+          "image": {
+            "width": 100,
+            "height": null,
+            "thumbhash": ""
+          }
+        }
+      }
+    },
+    {
+      "path": "$.ev.image.thumbhash",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "file",
+          "ref": "file-1",
+          "name": "screenshot.png",
+          "size": 3512,
+          "mimeType": "image/png",
+          "image": {
+            "width": 100,
+            "height": 50,
+            "thumbhash": false
+          }
+        }
+      }
+    },
+    {
+      "path": "$.ev.image",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "file",
+          "ref": "file-1",
+          "name": "screenshot.png",
+          "size": 3512,
+          "mimeType": "image/png",
+          "image": null
+        }
+      }
+    },
+    {
+      "path": "$.ev.title",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "start",
+          "title": true
+        }
+      }
+    },
+    {
+      "path": "$.ev.status",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "turn-end",
+          "status": "running"
+        }
+      }
+    },
+    {
+      "path": "$.turn",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "text",
+          "text": "Hello, 世界"
+        },
+        "turn": null
+      }
+    },
+    {
+      "path": "$.subagent",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "text",
+          "text": "Hello, 世界"
+        },
+        "subagent": 9
+      }
+    },
+    {
+      "path": "$.claudeUuid",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "text",
+          "text": "Hello, 世界"
+        },
+        "claudeUuid": ""
+      }
+    },
+    {
+      "path": "$.codexItemId",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "text",
+          "text": "Hello, 世界"
+        },
+        "codexItemId": ""
+      }
+    },
+    {
+      "path": "$.usage.input_tokens",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "text",
+          "text": "Hello, 世界"
+        },
+        "usage": {
+          "input_tokens": 1.5,
+          "output_tokens": 1
+        }
+      }
+    },
+    {
+      "path": "$.usage.output_tokens",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "text",
+          "text": "Hello, 世界"
+        },
+        "usage": {
+          "input_tokens": 1,
+          "output_tokens": -1
+        }
+      }
+    },
+    {
+      "path": "$.usage.context_window",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "text",
+          "text": "Hello, 世界"
+        },
+        "usage": {
+          "input_tokens": 1,
+          "output_tokens": 1,
+          "context_window": 0
+        }
+      }
+    },
+    {
+      "path": "$.usage.cache_read_input_tokens",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "text",
+          "text": "Hello, 世界"
+        },
+        "usage": {
+          "input_tokens": 1,
+          "output_tokens": 1,
+          "cache_read_input_tokens": null
+        }
+      }
+    },
+    {
+      "path": "$.usage.output_tokens",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "text",
+          "text": "Hello, 世界"
+        },
+        "usage": {
+          "input_tokens": 1
+        }
+      }
+    },
+    {
+      "path": "$.usage.service_tier",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "text",
+          "text": "Hello, 世界"
+        },
+        "usage": {
+          "input_tokens": 1,
+          "output_tokens": 1,
+          "service_tier": false
+        }
+      }
+    },
+    {
+      "path": "$.role",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "user",
+        "ev": {
+          "t": "service",
+          "text": "Model switched"
+        }
+      }
+    },
+    {
+      "path": "$.role",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "user",
+        "ev": {
+          "t": "start",
+          "title": "Initial prompt"
+        }
+      }
+    },
+    {
+      "path": "$.role",
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "user",
+        "ev": {
+          "t": "stop"
+        }
+      }
+    },
+    {
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "text"
+        }
+      },
+      "path": "$.ev.text"
+    },
+    {
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "text",
+          "thinking": true
+        }
+      },
+      "path": "$.ev.text"
+    },
+    {
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "text"
+        }
+      },
+      "path": "$.ev.text"
+    },
+    {
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "tool-call-start",
+          "name": "Bash",
+          "title": "Run a command",
+          "description": "Check repository",
+          "args": {
+            "command": "ls",
+            "options": {
+              "n": null,
+              "safe": true
+            }
+          }
+        }
+      },
+      "path": "$.ev.call"
+    },
+    {
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "tool-call-start",
+          "call": "t1",
+          "title": "Run a command",
+          "description": "Check repository",
+          "args": {
+            "command": "ls",
+            "options": {
+              "n": null,
+              "safe": true
+            }
+          }
+        }
+      },
+      "path": "$.ev.name"
+    },
+    {
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "tool-call-start",
+          "call": "t1",
+          "name": "Bash",
+          "description": "Check repository",
+          "args": {
+            "command": "ls",
+            "options": {
+              "n": null,
+              "safe": true
+            }
+          }
+        }
+      },
+      "path": "$.ev.title"
+    },
+    {
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "tool-call-start",
+          "call": "t1",
+          "name": "Bash",
+          "title": "Run a command",
+          "args": {
+            "command": "ls",
+            "options": {
+              "n": null,
+              "safe": true
+            }
+          }
+        }
+      },
+      "path": "$.ev.description"
+    },
+    {
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "file",
+          "name": "screenshot.png",
+          "size": 3512,
+          "mimeType": "image/png",
+          "image": {
+            "width": 100,
+            "height": 50,
+            "thumbhash": ""
+          }
+        }
+      },
+      "path": "$.ev.ref"
+    },
+    {
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "file",
+          "ref": "file-1",
+          "size": 3512,
+          "mimeType": "image/png",
+          "image": {
+            "width": 100,
+            "height": 50,
+            "thumbhash": ""
+          }
+        }
+      },
+      "path": "$.ev.name"
+    },
+    {
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "file",
+          "ref": "file-1",
+          "name": "screenshot.png",
+          "mimeType": "image/png",
+          "image": {
+            "width": 100,
+            "height": 50,
+            "thumbhash": ""
+          }
+        }
+      },
+      "path": "$.ev.size"
+    },
+    {
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "file",
+          "name": "notes.txt",
+          "size": 0
+        }
+      },
+      "path": "$.ev.ref"
+    },
+    {
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "file",
+          "ref": "file-2",
+          "size": 0
+        }
+      },
+      "path": "$.ev.name"
+    },
+    {
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "file",
+          "ref": "file-2",
+          "name": "notes.txt"
+        }
+      },
+      "path": "$.ev.size"
+    },
+    {
+      "value": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "service"
+        }
+      },
+      "path": "$.ev.text"
+    }
+  ],
+  "messages": [
+    {
+      "envelope": {
+        "id": "msg1",
+        "seq": 1,
+        "localId": "8f972b020d0b69cb17fd7a023e91c23a",
+        "content": {
+          "c": "Y2lwaGVydGV4dA==",
+          "t": "encrypted"
+        },
+        "createdAt": 1739000000010,
+        "updatedAt": 1739000000011
+      },
+      "decrypted": {
+        "role": "user",
+        "content": {
+          "type": "text",
+          "text": "Hello"
+        },
+        "localKey": "local"
+      },
+      "content": {
+        "role": "session",
+        "content": {
+          "id": "e1",
+          "time": 1739000000000,
+          "role": "agent",
+          "ev": {
+            "t": "text",
+            "text": "Hello, 世界"
+          }
+        },
+        "meta": {
+          "sentFrom": "android",
+          "model": null,
+          "allowedTools": [
+            "Read"
+          ],
+          "disallowedTools": null
+        }
+      },
+      "update": {
+        "id": "u-msg1",
+        "seq": 11,
+        "body": {
+          "t": "new-message",
+          "sid": "s1",
+          "message": {
+            "id": "msg1",
+            "seq": 1,
+            "localId": "8f972b020d0b69cb17fd7a023e91c23a",
+            "content": {
+              "c": "Y2lwaGVydGV4dA==",
+              "t": "encrypted"
+            },
+            "createdAt": 1739000000010,
+            "updatedAt": 1739000000011
+          }
+        },
+        "createdAt": 6
+      },
+      "page": {
+        "messages": [
+          {
+            "id": "msg1",
+            "seq": 1,
+            "localId": "8f972b020d0b69cb17fd7a023e91c23a",
+            "content": {
+              "c": "Y2lwaGVydGV4dA==",
+              "t": "encrypted"
+            },
+            "createdAt": 1739000000010,
+            "updatedAt": 1739000000011
+          }
+        ],
+        "hasMore": true
+      },
+      "history": {
+        "messages": [
+          {
+            "id": "msg1",
+            "seq": 1,
+            "localId": "8f972b020d0b69cb17fd7a023e91c23a",
+            "createdAt": 1739000000010,
+            "updatedAt": 1739000000011
+          }
+        ]
+      },
+      "legacyAgent": {
+        "role": "agent",
+        "content": {
+          "type": "message",
+          "message": "I found the issue in api/session.ts"
+        },
+        "meta": {
+          "displayText": "Found issue"
+        }
+      },
+      "rebound": {
+        "role": "session",
+        "content": {
+          "id": "step1a",
+          "time": 1739000000000,
+          "role": "agent",
+          "turn": "turn-1",
+          "claudeUuid": "uuid-1",
+          "codexItemId": "item-1",
+          "ev": {
+            "t": "tool-call-end",
+            "call": "t1"
+          }
+        }
+      }
+    },
+    {
+      "envelope": {
+        "id": "msg2",
+        "seq": 2,
+        "localId": null,
+        "content": {
+          "c": "cmlh",
+          "t": "encrypted"
+        },
+        "createdAt": 12,
+        "updatedAt": 13
+      },
+      "decrypted": {
+        "role": "user",
+        "content": {
+          "type": "text",
+          "text": "Hello"
+        },
+        "meta": {
+          "sentFrom": "test",
+          "expectsAcceptance": true,
+          "queuedWhileBusy": false,
+          "permissionMode": "yolo",
+          "modelProviderId": "openai"
+        }
+      },
+      "content": {
+        "role": "session",
+        "content": {
+          "id": "e1",
+          "time": 1739000000000,
+          "role": "agent",
+          "ev": {
+            "t": "file",
+            "ref": "file-1",
+            "name": "screenshot.png",
+            "size": 3512,
+            "mimeType": "image/png",
+            "image": {
+              "width": 100,
+              "height": 50,
+              "thumbhash": ""
+            }
+          }
+        },
+        "meta": {
+          "customSystemPrompt": null
+        }
+      },
+      "update": {
+        "id": "u-msg2",
+        "seq": 12,
+        "body": {
+          "t": "new-message",
+          "sid": "s1",
+          "message": {
+            "id": "msg2",
+            "seq": 2,
+            "localId": null,
+            "content": {
+              "c": "cmlh",
+              "t": "encrypted"
+            },
+            "createdAt": 12,
+            "updatedAt": 13
+          }
+        },
+        "createdAt": 6
+      },
+      "page": {
+        "messages": [
+          {
+            "id": "msg2",
+            "seq": 2,
+            "localId": null,
+            "content": {
+              "c": "cmlh",
+              "t": "encrypted"
+            },
+            "createdAt": 12,
+            "updatedAt": 13
+          }
+        ],
+        "hasMore": true
+      },
+      "history": {
+        "messages": [
+          {
+            "id": "msg2",
+            "seq": 2,
+            "localId": null,
+            "createdAt": 12,
+            "updatedAt": 13
+          }
+        ]
+      },
+      "legacyAgent": {
+        "role": "agent",
+        "content": {
+          "type": "message",
+          "message": "I found the issue in api/session.ts"
+        },
+        "meta": {
+          "displayText": "Found issue"
+        }
+      },
+      "rebound": {
+        "role": "session",
+        "content": {
+          "id": "step1a",
+          "time": 1739000000000,
+          "role": "agent",
+          "turn": "turn-1",
+          "claudeUuid": "uuid-1",
+          "codexItemId": "item-1",
+          "ev": {
+            "t": "tool-call-end",
+            "call": "t1"
+          }
+        }
+      }
+    },
+    {
+      "envelope": {
+        "id": "msg3",
+        "seq": 3,
+        "localId": null,
+        "content": {
+          "c": "",
+          "t": "encrypted"
+        },
+        "createdAt": 12,
+        "updatedAt": 13
+      },
+      "decrypted": {
+        "role": "session",
+        "content": {
+          "id": "e1",
+          "time": 1739000000000,
+          "role": "agent",
+          "usage": {
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "ev": {
+            "t": "stop"
+          }
+        }
+      },
+      "content": {
+        "role": "session",
+        "content": {
+          "id": "e1",
+          "time": 1739000000000,
+          "role": "agent",
+          "subagent": "cjld2cjxh0000qzrmn831i7rn",
+          "usage": {
+            "input_tokens": 43,
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "output_tokens": 10,
+            "context_window": 1000,
+            "futureCounter": 2
+          },
+          "ev": {
+            "t": "tool-call-start",
+            "call": "t1",
+            "name": "Bash",
+            "title": "Run a command",
+            "description": "Check repository",
+            "args": {
+              "command": "ls",
+              "options": {
+                "n": null,
+                "safe": true
+              }
+            }
+          }
+        },
+        "meta": {
+          "fallbackModel": null
+        }
+      },
+      "update": {
+        "id": "u-msg3",
+        "seq": 13,
+        "body": {
+          "t": "new-message",
+          "sid": "s1",
+          "message": {
+            "id": "msg3",
+            "seq": 3,
+            "localId": null,
+            "content": {
+              "c": "",
+              "t": "encrypted"
+            },
+            "createdAt": 12,
+            "updatedAt": 13
+          }
+        },
+        "createdAt": 6
+      },
+      "page": {
+        "messages": [
+          {
+            "id": "msg3",
+            "seq": 3,
+            "localId": null,
+            "content": {
+              "c": "",
+              "t": "encrypted"
+            },
+            "createdAt": 12,
+            "updatedAt": 13
+          }
+        ],
+        "hasMore": false
+      },
+      "history": {
+        "messages": [
+          {
+            "id": "msg3",
+            "seq": 3,
+            "localId": null,
+            "createdAt": 12,
+            "updatedAt": 13
+          }
+        ]
+      },
+      "legacyAgent": {
+        "role": "agent",
+        "content": {
+          "type": "message",
+          "message": "I found the issue in api/session.ts"
+        },
+        "meta": {
+          "displayText": "Found issue"
+        }
+      },
+      "rebound": {
+        "role": "session",
+        "content": {
+          "id": "step1a",
+          "time": 1739000000000,
+          "role": "agent",
+          "turn": "turn-1",
+          "claudeUuid": "uuid-1",
+          "codexItemId": "item-1",
+          "ev": {
+            "t": "tool-call-end",
+            "call": "t1"
+          }
+        }
+      }
+    }
+  ],
+  "activities": [
+    {
+      "type": "activity",
+      "id": "s1",
+      "active": true,
+      "activeAt": 1739000000100,
+      "thinking": true
+    },
+    {
+      "type": "activity",
+      "id": "s1",
+      "active": false,
+      "activeAt": 1739000000101,
+      "thinking": false
+    },
+    {
+      "type": "machine-activity",
+      "id": "m1",
+      "active": false,
+      "activeAt": 1739000000102
+    },
+    {
+      "type": "activity",
+      "id": "s1",
+      "active": true,
+      "activeAt": 1739000000103
+    }
+  ],
+  "meta": {
+    "sentFrom": "android",
+    "expectsAcceptance": true,
+    "queuedWhileBusy": false,
+    "permissionMode": "auto",
+    "model": null,
+    "modelProviderId": "anthropic",
+    "fallbackModel": null,
+    "customSystemPrompt": null,
+    "appendSystemPrompt": "Be concise",
+    "allowedTools": [
+      "Read"
+    ],
+    "disallowedTools": null,
+    "effort": "high",
+    "displayText": "Hello"
+  },
+  "rigs": {
+    "bot": {
+      "id": "bot1",
+      "name": "Name",
+      "username": "example",
+      "workspaceId": "ws1",
+      "orderKey": "a0",
+      "systemKey": null,
+      "additive": [
+        1
+      ]
+    },
+    "provider": {
+      "id": "p1",
+      "kind": "api",
+      "name": "Provider",
+      "extra": true
+    }
+  },
+  "emptyRecords": [
+    {
+      "role": "user",
+      "content": {
+        "type": "text",
+        "text": ""
+      },
+      "localKey": "",
+      "meta": {
+        "appendSystemPrompt": ""
+      }
+    },
+    {
+      "role": "agent",
+      "content": {
+        "type": "output",
+        "data": {
+          "type": "message",
+          "message": ""
+        }
+      }
+    },
+    {
+      "role": "session",
+      "content": {
+        "id": "e1",
+        "time": 1739000000000,
+        "role": "agent",
+        "ev": {
+          "t": "file",
+          "ref": "",
+          "name": "",
+          "size": 0,
+          "mimeType": ""
+        }
+      }
+    }
+  ],
+  "agentStates": [
+    {
+      "controlledByUser": true,
+      "requests": [
+        "pending"
+      ],
+      "completedRequests": [
+        "approved",
+        "denied",
+        "canceled",
+        "legacy",
+        "both"
+      ],
+      "value": {
+        "controlledByUser": true,
+        "requests": {
+          "pending": {
+            "tool": "Bash",
+            "arguments": {
+              "command": "ls"
+            },
+            "createdAt": 100,
+            "toolUseId": "t1"
+          }
+        },
+        "completedRequests": {
+          "approved": {
+            "tool": "Edit",
+            "arguments": {
+              "file": "a"
+            },
+            "status": "approved",
+            "completedAt": 102,
+            "decision": "approved_for_session",
+            "allowedTools": [
+              "Edit"
+            ]
+          },
+          "denied": {
+            "tool": "Bash",
+            "arguments": null,
+            "status": "denied",
+            "reason": "No",
+            "completedAt": 103,
+            "decision": "denied"
+          },
+          "canceled": {
+            "tool": "Read",
+            "status": "canceled",
+            "completedAt": 104,
+            "decision": "abort"
+          },
+          "legacy": {
+            "tool": "Bash",
+            "status": "approved",
+            "allowTools": [
+              "Bash"
+            ],
+            "completedAt": 101,
+            "decision": "approved",
+            "reason": ""
+          },
+          "both": {
+            "tool": "Read",
+            "status": "approved",
+            "allowedTools": [
+              "Read"
+            ],
+            "allowTools": [
+              "Bash"
+            ],
+            "completedAt": 99
+          }
+        },
+        "communications": {},
+        "completedCommunications": {}
+      }
+    },
+    {
+      "controlledByUser": false,
+      "requests": [],
+      "completedRequests": [],
+      "value": {
+        "controlledByUser": false,
+        "requests": {},
+        "completedRequests": {},
+        "communications": {
+          "question": {
+            "kind": "question",
+            "createdAt": 1,
+            "text": "Choose one",
+            "form": {
+              "questions": [
+                {
+                  "id": "q1",
+                  "header": "Format",
+                  "question": "Pick output",
+                  "multiSelect": true,
+                  "allowCustom": false,
+                  "required": false,
+                  "options": [
+                    {
+                      "label": "JSON",
+                      "description": "Machine-readable"
+                    },
+                    {
+                      "label": "Text"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "completedCommunications": {
+          "answered": {
+            "kind": "question",
+            "status": "answered",
+            "completedAt": 2,
+            "answers": {
+              "q1": {
+                "options": [
+                  "JSON"
+                ],
+                "custom": "YAML"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "aliases": {
+        "controlledByUser": false,
+        "completedRequests": {
+          "allowed": {
+            "tool": "Bash",
+            "status": "approved",
+            "allowedTools": [
+              "Bash"
+            ]
+          },
+          "allow": {
+            "tool": "Bash",
+            "status": "approved",
+            "allowTools": [
+              "Bash"
+            ]
+          },
+          "both": {
+            "tool": "Read",
+            "status": "approved",
+            "allowedTools": [
+              "Read"
+            ],
+            "allowTools": [
+              "Bash"
+            ]
+          },
+          "clear": {
+            "tool": "Bash",
+            "status": "approved",
+            "allowedTools": null,
+            "allowTools": [
+              "Bash"
+            ]
+          },
+          "none": {
+            "tool": "Bash",
+            "status": "approved"
+          },
+          "invalid": {
+            "tool": "Bash",
+            "status": "approved",
+            "allowedTools": [
+              3
+            ]
+          },
+          "malformedWithFallback": {
+            "tool": "Read",
+            "status": "approved",
+            "allowedTools": [
+              3
+            ],
+            "allowTools": [
+              "Read"
+            ]
+          },
+          "emptyWins": {
+            "tool": "Read",
+            "status": "approved",
+            "allowedTools": [],
+            "allowTools": [
+              "Read"
+            ]
+          }
+        }
+      },
+      "communications": {
+        "controlledByUser": false,
+        "communications": {
+          "question": {
+            "kind": "question",
+            "form": {
+              "questions": [
+                {
+                  "id": "q1",
+                  "header": "H",
+                  "question": "Pick",
+                  "multiSelect": true,
+                  "options": [
+                    {
+                      "label": "A"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

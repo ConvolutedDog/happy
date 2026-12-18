@@ -1,0 +1,134 @@
+{
+  "empty": {
+    "sessionPage": {
+      "sessions": [],
+      "nextCursor": null,
+      "hasNext": false
+    },
+    "history": {
+      "messages": [],
+      "hasMore": false
+    },
+    "stored": {
+      "messages": []
+    },
+    "ping": {},
+    "authApproval": {
+      "success": true
+    }
+  },
+  "message": {
+    "sid": "s1",
+    "message": "b3BhcXVlCg==",
+    "localId": "local-message-1"
+  },
+  "updateParams": [
+    [
+      true,
+      {
+        "sid": "s1",
+        "expectedVersion": 7,
+        "metadata": "bWV0YQ=="
+      },
+      {
+        "sid": "s1",
+        "expectedVersion": 7,
+        "metadata": "bWV0YQ=="
+      }
+    ],
+    [
+      false,
+      {
+        "sid": "s1",
+        "expectedVersion": 8,
+        "agentState": "Y3R4"
+      },
+      {
+        "sid": "s1",
+        "expectedVersion": 8,
+        "agentState": "Y3R4"
+      }
+    ],
+    [
+      false,
+      {
+        "sid": "s1",
+        "expectedVersion": 8,
+        "agentState": null
+      },
+      {
+        "sid": "s1",
+        "expectedVersion": 8,
+        "agentState": null
+      }
+    ]
+  ],
+  "acks": [
+    {
+      "result": "success",
+      "version": 8,
+      "metadata": "bWV0YQ=="
+    },
+    {
+      "result": "version-mismatch",
+      "version": 7,
+      "metadata": "bWV0YQ=="
+    },
+    {
+      "result": "error"
+    },
+    {
+      "result": "success",
+      "version": 9,
+      "agentState": null
+    },
+    {
+      "result": "success",
+      "version": 10,
+      "agentState": "Y3R4"
+    },
+    {
+      "result": "version-mismatch",
+      "version": 8,
+      "agentState": null
+    },
+    {
+      "result": "error"
+    }
+  ],
+  "rpc": [
+    {
+      "ok": true,
+      "result": "Y2lwaGVydGV4dA=="
+    },
+    {
+      "ok": true,
+      "result": null
+    },
+    {
+      "ok": true
+    },
+    {
+      "ok": true,
+      "result": {
+        "ack": "daemon-owned"
+      }
+    },
+    {
+      "ok": false,
+      "error": "Invalid parameters: method is required"
+    },
+    {
+      "ok": false,
+      "error": "RPC method not available"
+    },
+    {
+      "ok": false,
+      "error": "Cannot call RPC on the same socket"
+    },
+    {
+      "ok": false,
+      "error": "RPC target disconnected"
+    }
+  ]
+}

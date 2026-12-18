@@ -1,0 +1,10 @@
+{
+  "app": {
+    "bundleName": "com.slopus.happy.harmony",
+    "vendor": "slopus",
+    "versionCode": 1000000,
+    "versionName": "0.1.0",
+    "icon": "$media:happy",
+    "label": "$string:app_name"
+  }
+}

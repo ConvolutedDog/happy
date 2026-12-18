@@ -1,0 +1,7 @@
+{
+  "module": {
+    "name": "happy_wire",
+    "type": "har",
+    "deviceTypes": ["phone", "tablet"]
+  }
+}

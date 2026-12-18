@@ -1,0 +1,22 @@
+{
+  "color": [
+    {"name": "windowBackground", "value": "#F4F2FF"},
+    {"name": "brand", "value": "#000000"},
+    {"name": "brandText", "value": "#FFFFFF"},
+    {"name": "surface", "value": "#FFFFFF"},
+    {"name": "card", "value": "#F8F8F8"},
+    {"name": "textPrimary", "value": "#000000"},
+    {"name": "textSecondary", "value": "#49454F"},
+    {"name": "line", "value": "#EAEAEA"},
+    {"name": "danger", "value": "#B3261E"},
+    {"name": "warningSurface", "value": "#FFF8F0"},
+    {"name": "warningText", "value": "#5A3C06"},
+    {"name": "inputBackground", "value": "#F5F5F5"},
+    {"name": "buttonSecondary", "value": "#F0F0F0"},
+    {"name": "chipBackground", "value": "#EAEAEA"},
+    {"name": "statusOnline", "value": "#34C759"},
+    {"name": "welcomeBase", "value": "#F4F2FF"},
+    {"name": "welcomeTint", "value": "#C4B5FD"},
+    {"name": "welcomeText", "value": "#14112E"}
+  ]
+}
